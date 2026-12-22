@@ -13,10 +13,17 @@
     sessionId: 'qasrgo_session_id'
   };
 
-  const DEFAULT_BASE = 'http://127.0.0.1:8000/api/';
+  // Same-origin API in production; localhost remains supported for local development.
+  const DEFAULT_BASE = '/api/';
 
   function getBaseUrl() {
-    const saved = window.QASRGO_API_BASE || localStorage.getItem(KEYS.baseUrl) || DEFAULT_BASE;
+    let saved = window.QASRGO_API_BASE || localStorage.getItem(KEYS.baseUrl) || DEFAULT_BASE;
+    const isRemoteHost = window.location.protocol.startsWith('http')
+      && !['127.0.0.1', 'localhost'].includes(window.location.hostname);
+    if (isRemoteHost && /^https?:\/\/(127\.0\.0\.1|localhost)(:\d+)?\//i.test(saved)) {
+      saved = DEFAULT_BASE;
+      localStorage.removeItem(KEYS.baseUrl);
+    }
     return saved.endsWith('/') ? saved : saved + '/';
   }
 
