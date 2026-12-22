@@ -9,7 +9,10 @@ Backendni ishga tushirish:
 2. PostgreSQL -> PostgreSQL-16 -> Switch on ni bosing.
 3. Shu papkadagi START_BACKEND.bat faylini ikki marta bosing.
 
-Asosiy manzillar:
+Frontend:
+http://127.0.0.1:8000/
+
+Asosiy API manzillar:
 Swagger:
 http://127.0.0.1:8000/api/docs/
 

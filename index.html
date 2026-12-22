@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QASRGO — Zamonaviy va klassik mebellar do'koni</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <!-- Announcement Bar -->
+  <div class="promo-bar">
+    Toshkent bo'ylab yetkazib berish va yig'ib o'rnatish — buyurtmangiz bizdan
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="QASRGO bosh sahifa">
+        <span class="brand__mark">Q</span>
+        <span class="brand__text">QASRGO</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Asosiy menyu">
+        <a href="catalog.html?cat=divanlar">Divanlar</a>
+        <a href="catalog.html?cat=kreslolar">Kreslolar</a>
+        <a href="catalog.html?cat=stollar">Stollar</a>
+        <a href="catalog.html">Yotoqxona</a>
+        <a href="catalog.html">Dekor</a>
+        <a href="catalog.html" class="nav-sale">Chegirmalar</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="admin.html" class="mobile-admin-shortcut">Admin</a>
+        <button type="button" class="icon-btn icon-btn--dark" data-open-search aria-label="Qidirish">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn icon-btn--dark" data-open-wish aria-label="Saralanganlar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+          <span class="icon-btn__dot" data-wish-count data-count="0">0</span>
+        </button>
+        <a href="cart.html" class="cart-pill" aria-label="Savat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-pill__text">Savat ·</span>
+          <span data-cart-count>2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Carousel -->
+    <section class="hero" id="hero-carousel" aria-label="Asosiy kolleksiyalar"></section>
+
+    <!-- Categories -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__meta">
+            <span class="kicker">KATEGORIYALAR</span>
+            <h2 class="section-title">Har bir xona uchun</h2>
+          </div>
+          <a href="catalog.html" class="link-arrow">Barcha kategoriyalar →</a>
+        </div>
+        <div class="categories-grid" id="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- New Arrivals Carousel -->
+    <section class="section section--tight" style="padding-top:16px;">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__meta">
+            <span class="kicker">YANGI KOLLEKSIYA · 2026</span>
+            <h2 class="section-title">Yangi kelganlar</h2>
+          </div>
+          <div style="display:flex;gap:10px;">
+            <button type="button" class="icon-btn icon-btn--light" id="new-prev" aria-label="Oldingi">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="icon-btn icon-btn--light" id="new-next" aria-label="Keyingi">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="carousel-wrap">
+          <div class="carousel-track" id="new-track"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Split Banner -->
+    <section class="split-dark" style="margin-top:64px;">
+      <div class="split-dark__media">
+        <img src="assets/images/hero-living.jpg" alt="QASRGO interyer" loading="lazy">
+      </div>
+      <div class="split-dark__body">
+        <span class="brand__mark" style="width:46px;height:46px;font-size:26px;">Q</span>
+        <span class="kicker kicker--gold">QASRGO HAQIDA</span>
+        <h2 class="split-dark__title">Uyingiz — sizning qasringiz</h2>
+        <p class="split-dark__text">
+          Biz har bir mebelni tabiiy yog'och, chidamli matolar va nafis dizayn uyg'unligida yaratamiz. Buyurtmangiz uyingizgacha yetkazilib, ustalarimiz tomonidan puxta yig'ib o'rnatiladi.
+        </p>
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-item__title">Yetkazib berish</div>
+            <div class="feature-item__desc">Toshkent va viloyatlarga</div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-item__title">Yig'ib o'rnatish</div>
+            <div class="feature-item__desc">Usta uyingizga keladi</div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-item__title">Rasmiy kafolat</div>
+            <div class="feature-item__desc">Har bir mahsulotga</div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-item__title">Bo'lib to'lash</div>
+            <div class="feature-item__desc">Muddatli to'lov imkoni</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__meta">
+            <span class="kicker">XONALAR BO'YICHA</span>
+            <h2 class="section-title">Tayyor interyer g'oyalari</h2>
+          </div>
+          <a href="catalog.html" class="link-arrow">Barchasini ko'rish →</a>
+        </div>
+        <div class="rooms-grid" id="rooms-grid"></div>
+      </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="section" style="padding-top:16px;">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__meta">
+            <span class="kicker">XARIDORLAR TANLOVI</span>
+            <h2 class="section-title">Eng ko'p sotilganlar</h2>
+          </div>
+          <div class="pills-row" id="best-pills">
+            <button type="button" class="pill is-active" data-cat="all">Hammasi</button>
+            <button type="button" class="pill" data-cat="divanlar">Divanlar</button>
+            <button type="button" class="pill" data-cat="kreslolar">Kreslolar</button>
+            <button type="button" class="pill" data-cat="stollar">Stollar</button>
+          </div>
+        </div>
+        <div class="products-grid-4" id="bestsellers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <div class="newsletter__text">
+          <h2 class="newsletter__title">Yangi kolleksiyalarni birinchi bo'lib ko'ring</h2>
+          <p class="newsletter__desc">Chegirmalar va yopiq sotuvlar haqida xabar beramiz.</p>
+        </div>
+        <form class="newsletter__form" id="newsletter-form">
+          <input type="text" placeholder="Telefon yoki e-pochta" required>
+          <button type="submit" class="btn btn--dark">Obuna bo'lish</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand__mark">Q</span>
+            <span class="brand__text">QASRGO</span>
+          </a>
+          <p class="footer-brand__desc">
+            Zamonaviy va klassik mebellar do'koni. Showroom: Toshkent sh., Yunusobod tumani, Amir Temur shoh ko'chasi.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__title">Katalog</h4>
+          <ul>
+            <li><a href="catalog.html?cat=divanlar">Divanlar</a></li>
+            <li><a href="catalog.html?cat=kreslolar">Kreslolar</a></li>
+            <li><a href="catalog.html?cat=stollar">Stol va stullar</a></li>
+            <li><a href="catalog.html">Yotoqxona</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__title">Xaridorlarga</h4>
+          <ul>
+            <li><a href="cart.html">Savat va buyurtma</a></li>
+            <li><a href="profile.html">Mening buyurtmalarim</a></li>
+            <li><a href="product.html?id=verde">Yetkazib berish va kafolat</a></li>
+            <li><a href="admin.html">Admin panel</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col__title">Aloqa</h4>
+          <ul>
+            <li>+998 71 200 00 00</li>
+            <li>Har kuni 9:00 — 21:00</li>
+            <li>Instagram · Telegram</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 QASRGO</span>
+        <span>Maxfiylik siyosati · Foydalanish shartlari</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

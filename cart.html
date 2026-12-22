@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Savat va buyurtma — QASRGO</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="cart">
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">Q</span>
+        <span class="brand__text">QASRGO</span>
+      </a>
+
+      <div class="checkout-steps" aria-label="Buyurtma bosqichlari">
+        <span class="checkout-step is-active"><span class="checkout-step__num">1</span> Savat</span>
+        <span class="checkout-step-line"></span>
+        <span class="checkout-step"><span class="checkout-step__num">2</span> Ma'lumotlar</span>
+        <span class="checkout-step-line"></span>
+        <span class="checkout-step"><span class="checkout-step__num">3</span> To'lov</span>
+      </div>
+
+      <a href="catalog.html" class="header-back-link">← Xaridni davom ettirish</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container cart-layout">
+      <!-- Left Column -->
+      <div>
+        <h1 class="cart-title">Savatingiz</h1>
+
+        <div class="cart-card" id="cart-items-wrap"></div>
+
+        <div class="cart-card">
+          <h2 class="cart-card__title">Yetkazib berish ma'lumotlari</h2>
+          <div class="form-grid-2">
+            <div class="field field--full" id="saved-address-wrap" style="display:none;">
+              <label for="c-address-select">Saqlangan manzil (backend)</label>
+              <select id="c-address-select"></select>
+            </div>
+            <div class="field">
+              <label for="c-name">Ism familiya</label>
+              <input type="text" id="c-name" value="Bobur Shovkatov">
+            </div>
+            <div class="field">
+              <label for="c-phone">Telefon</label>
+              <input type="tel" id="c-phone" placeholder="+998 __ ___ __ __">
+            </div>
+            <div class="field field--full">
+              <label for="c-address">Manzil</label>
+              <input type="text" id="c-address" placeholder="Toshkent, tuman, ko'cha va uy raqami">
+            </div>
+            <div class="field">
+              <label for="c-date">Yetkazish sanasi</label>
+              <input type="date" id="c-date">
+            </div>
+            <div class="field">
+              <label for="c-slot">Yetkazish vaqti</label>
+              <select id="c-slot">
+                <option value="10:00-14:00">10:00 – 14:00</option>
+                <option value="14:00-18:00">14:00 – 18:00</option>
+                <option value="18:00-21:00">18:00 – 21:00</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="c-comment">Izoh (ixtiyoriy)</label>
+              <input type="text" id="c-comment" placeholder="Qavat, lift, domofon kodi...">
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-card">
+          <h2 class="cart-card__title">To'lov usuli</h2>
+          <div class="payment-coming-soon" role="status">
+            <strong>Onlayn to'lovlar vaqtincha yopiq</strong>
+            <span>Click, Payme va muddatli to'lov tizimlari tez kunda ishga tushadi.</span>
+          </div>
+          <div class="pay-grid">
+            <button type="button" class="pay-card is-active" data-pay="cash">
+              <div>
+                <div class="pay-card__title">Naqd pul</div>
+                <div class="pay-card__sub">Yetkazilganda</div>
+              </div>
+              <span class="pay-card__radio"></span>
+            </button>
+          </div>
+          <div id="installment-months-wrap" style="display:none;gap:10px;margin-top:14px;align-items:center;">
+            <span style="font-size:13px;font-weight:700;color:var(--text-secondary);">Muddat:</span>
+            <button type="button" class="size-chip" data-inst-m="6">6 oy</button>
+            <button type="button" class="size-chip is-active" data-inst-m="12">12 oy</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Summary -->
+      <aside class="summary-card" id="cart-summary-card">
+        <h2 class="summary-card__title">Buyurtma</h2>
+
+        <div class="summary-row">
+          <span id="sum-count-label">Mahsulotlar (3)</span>
+          <span id="sum-subtotal">23 300 000 so'm</span>
+        </div>
+        <div class="summary-row summary-row--discount">
+          <span>Chegirma</span>
+          <span id="sum-discount">− 1 600 000 so'm</span>
+        </div>
+        <div class="summary-row">
+          <span>Yetkazish va yig'ish</span>
+          <span style="color:var(--gold-300);font-weight:700;">Bepul</span>
+        </div>
+
+        <div class="promo-row">
+          <input type="text" id="promo-input" placeholder="Promokod (masalan: QASR10)">
+          <button type="button" class="btn btn--outline-light btn--sm" id="promo-apply-btn" style="height:44px;">Qo'llash</button>
+        </div>
+
+        <div class="summary-total">
+          <span class="summary-total__label">Jami</span>
+          <span class="summary-total__val" id="sum-total">21 700 000 so'm</span>
+        </div>
+
+        <button type="button" class="btn btn--gold btn--lg" id="checkout-submit-btn" style="width:100%;">Buyurtmani tasdiqlash</button>
+        <p class="summary-note">
+          Buyurtmani tasdiqlash orqali ommaviy oferta shartlariga rozilik bildirasiz.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Order Success Modal -->
+  <div class="modal-backdrop" id="order-success-modal">
+    <div class="modal" style="text-align:center;padding:42px 32px;">
+      <span class="brand__mark" style="width:56px;height:56px;font-size:28px;margin-bottom:14px;">✓</span>
+      <h2 class="font-serif" style="font-size:40px;margin-bottom:8px;">Buyurtmangiz qabul qilindi!</h2>
+      <p style="color:var(--text-secondary);margin-bottom:22px;">
+        Buyurtma raqami: <strong id="success-order-id">#QG-1285</strong>. Operatorimiz tez orada bog'lanib yetkazish vaqtini tasdiqlaydi.
+      </p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <a href="profile.html" class="btn btn--dark">Buyurtmani kuzatish</a>
+        <a href="admin.html#orders" class="btn btn--outline-dark">Admin panelda ko'rish</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>

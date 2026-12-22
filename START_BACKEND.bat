@@ -28,11 +28,12 @@ if errorlevel 1 (
 
 echo.
 echo Backend ishga tushmoqda...
-echo Swagger: http://127.0.0.1:8000/api/docs/
-echo API:     http://127.0.0.1:8000/api/
-echo Schema:  http://127.0.0.1:8000/api/schema/
+echo Frontend: http://127.0.0.1:8000/
+echo Swagger:  http://127.0.0.1:8000/api/docs/
+echo API:      http://127.0.0.1:8000/api/
+echo Schema:   http://127.0.0.1:8000/api/schema/
 echo.
-start "QASRGO Swagger" http://127.0.0.1:8000/api/docs/
+start "QASRGO Frontend" http://127.0.0.1:8000/
 ".venv\Scripts\python.exe" manage.py runserver 127.0.0.1:8000
 
 pause

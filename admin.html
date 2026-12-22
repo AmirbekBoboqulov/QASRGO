@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QASRGO Admin — Boshqaruv paneli</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-shell">
+    <!-- Sidebar (Desktop) -->
+    <aside class="admin-sidebar">
+      <div class="admin-sidebar__brand">
+        <span class="brand__mark">Q</span>
+        <div>
+          <span class="brand__text">QASRGO</span>
+          <span class="admin-sidebar__role">ADMIN PANEL</span>
+        </div>
+      </div>
+
+      <nav class="admin-nav" aria-label="Admin navigatsiya">
+        <button type="button" class="admin-nav__item is-active" data-view="dashboard">
+          <span class="admin-nav__item-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            Boshqaruv paneli
+          </span>
+        </button>
+        <button type="button" class="admin-nav__item" data-view="orders">
+          <span class="admin-nav__item-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+            Buyurtmalar
+          </span>
+          <span class="admin-nav__badge" id="nav-orders-badge">0</span>
+        </button>
+        <button type="button" class="admin-nav__item" data-view="products">
+          <span class="admin-nav__item-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 13v-2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2"/><path d="M2 15a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v3H2z"/></svg>
+            Mahsulotlar
+          </span>
+        </button>
+        <button type="button" class="admin-nav__item" data-view="add-product">
+          <span class="admin-nav__item-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+            Yangi mahsulot
+          </span>
+        </button>
+        <button type="button" class="admin-nav__item" data-view="categories">
+          <span class="admin-nav__item-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+            Kategoriyalar
+          </span>
+        </button>
+        <button type="button" class="admin-nav__item" data-view="inventory">
+          <span class="admin-nav__item-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg>
+            Ombor
+          </span>
+        </button>
+        <button type="button" class="admin-nav__item" data-view="promos">
+          <span class="admin-nav__item-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12 12 20 4 12V4h8z"/><circle cx="8.5" cy="8.5" r="1.2"/></svg>
+            Promokodlar
+          </span>
+        </button>
+        <button type="button" class="admin-nav__item" data-view="banners">
+          <span class="admin-nav__item-left">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 15 5-5 4 4 3-3 6 6"/></svg>
+            Bannerlar
+          </span>
+        </button>
+      </nav>
+
+      <div class="admin-alert-box">
+        <div class="admin-alert-box__title" id="admin-conn-title">API Holati</div>
+        <div class="admin-alert-box__text" id="admin-conn-text">Tekshirilmoqda...</div>
+        <button type="button" class="btn btn--gold btn--sm" id="admin-auth-btn" style="width:100%;height:32px;margin-top:10px;font-size:12px;">Admin Kirish (OTP)</button>
+      </div>
+
+      <a href="index.html" class="admin-store-link">← Do'konga qaytish</a>
+    </aside>
+
+    <!-- Main Area -->
+    <main class="admin-main">
+      <!-- ==================== DASHBOARD VIEW ==================== -->
+      <section class="admin-view is-active" id="view-dashboard">
+        <div class="admin-topbar">
+          <div class="admin-topbar__left">
+            <h1>Boshqaruv paneli</h1>
+            <p class="admin-topbar__sub" id="admin-greeting-sub">QASRGO do'kon holati va statistika</p>
+          </div>
+          <div class="admin-topbar__actions">
+            <button type="button" class="btn btn--outline-dark btn--sm" id="api-settings-btn" style="height:40px;">API Sozlash</button>
+            <button type="button" class="btn btn--dark btn--sm" data-view="add-product" style="height:40px;">+ Mahsulot qo'shish</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid-4">
+          <div class="a-card kpi-revenue-card">
+            <div class="kpi-label">To'langan tushum</div>
+            <div class="kpi-val" id="kpi-revenue">0 so'm</div>
+            <span class="kpi-delta kpi-delta--up" id="kpi-revenue-sub">Backend API</span>
+          </div>
+          <div class="a-card">
+            <div class="kpi-label">Jami buyurtmalar</div>
+            <div class="kpi-val" id="kpi-orders-count">0</div>
+            <span class="kpi-delta kpi-delta--up" id="kpi-pending-count">0 ta jarayonda</span>
+          </div>
+          <div class="a-card">
+            <div class="kpi-label">Faol mahsulotlar</div>
+            <div class="kpi-val" id="kpi-products-count">0</div>
+            <span class="kpi-delta kpi-delta--up">Katalogda</span>
+          </div>
+          <div class="a-card">
+            <div class="kpi-label">Mijozlar</div>
+            <div class="kpi-val" id="kpi-customers-count">0</div>
+            <span class="kpi-delta kpi-delta--up">Ro'yxatdan o'tgan</span>
+          </div>
+        </div>
+
+        <div class="dash-grid-2">
+          <div class="a-card">
+            <div class="a-card__head">
+              <h2 class="a-card__title">So'nggi buyurtmalar</h2>
+              <button type="button" class="link-arrow" data-view="orders">Barchasi →</button>
+            </div>
+            <div class="table-wrap">
+              <table class="a-table">
+                <thead>
+                  <tr><th>ID</th><th>Mijoz</th><th>To'lov</th><th>Summa</th><th>Holat</th></tr>
+                </thead>
+                <tbody id="dash-orders-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="a-card a-card--dark">
+            <div class="a-card__head">
+              <h2 class="a-card__title">Buyurtmalar holati</h2>
+            </div>
+            <div class="cat-bars" id="dash-status-bars"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ORDERS VIEW ==================== -->
+      <section class="admin-view" id="view-orders">
+        <div class="admin-topbar">
+          <div class="admin-topbar__left">
+            <span class="kicker">SAVDO / BUYURTMALAR</span>
+            <h1>Buyurtmalar</h1>
+          </div>
+          <div class="admin-topbar__actions">
+            <div class="admin-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="admin-order-search" placeholder="Raqam, mijoz, telefon...">
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-grid-5" id="order-status-tiles"></div>
+
+        <div class="orders-split">
+          <div class="a-card">
+            <div class="table-wrap">
+              <table class="a-table">
+                <thead>
+                  <tr><th>Buyurtma</th><th>Mijoz</th><th>To'lov</th><th>Summa</th><th>Holat</th></tr>
+                </thead>
+                <tbody id="orders-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="a-card order-detail-panel" id="order-detail-panel"></div>
+        </div>
+      </section>
+
+      <!-- ==================== PRODUCTS VIEW ==================== -->
+      <section class="admin-view" id="view-products">
+        <div class="admin-topbar">
+          <div class="admin-topbar__left">
+            <span class="kicker">KATALOG / MAHSULOTLAR</span>
+            <h1>Mahsulotlar</h1>
+          </div>
+          <div class="admin-topbar__actions">
+            <button type="button" class="btn btn--outline-dark btn--sm" id="export-csv-btn">CSV eksport</button>
+            <button type="button" class="btn btn--dark btn--sm" data-view="add-product" style="height:38px;">+ Yangi mahsulot</button>
+          </div>
+        </div>
+
+        <div class="a-card">
+          <div class="a-toolbar">
+            <div class="a-tabs" id="prod-filter-tabs">
+              <button type="button" class="a-tab is-active" data-pstatus="all">Hammasi</button>
+              <button type="button" class="a-tab" data-pstatus="active">Sotuvda</button>
+              <button type="button" class="a-tab" data-pstatus="draft">Qoralama</button>
+              <button type="button" class="a-tab" data-pstatus="archived">Arxiv</button>
+            </div>
+            <div class="admin-search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="admin-prod-search" placeholder="Mahsulot yoki SKU...">
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="a-table">
+              <thead>
+                <tr><th>Mahsulot</th><th>Kategoriya</th><th>Narx</th><th>Holat</th><th>Amal</th></tr>
+              </thead>
+              <tbody id="products-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ADD PRODUCT VIEW ==================== -->
+      <section class="admin-view" id="view-add-product">
+        <div class="admin-topbar">
+          <div class="admin-topbar__left">
+            <span class="kicker">KATALOG / YANGI</span>
+            <h1>Yangi mahsulot qo'shish</h1>
+          </div>
+          <div class="admin-topbar__actions">
+            <button type="button" class="btn btn--outline-dark btn--sm" id="save-draft-btn">Qoralama saqlash</button>
+            <button type="button" class="btn btn--gold btn--sm" id="publish-prod-btn" style="height:38px;">Saytga chiqarish</button>
+          </div>
+        </div>
+
+        <form id="add-product-form" class="add-prod-grid">
+          <div style="display:flex;flex-direction:column;gap:20px;">
+            <div class="a-card">
+              <h2 class="a-card__title" style="margin-bottom:16px;">Asosiy ma'lumot</h2>
+              <div class="form-grid-2">
+                <div class="field field--full">
+                  <label for="np-name">Mahsulot nomi</label>
+                  <input type="text" id="np-name" placeholder="Avenue kreslo" required>
+                </div>
+                <div class="field">
+                  <label for="np-slug">Slug (URL nomi)</label>
+                  <input type="text" id="np-slug" placeholder="avenue-kreslo" required>
+                </div>
+                <div class="field">
+                  <label for="np-sku">SKU (Artikul)</label>
+                  <input type="text" id="np-sku" placeholder="QG-7001" required>
+                </div>
+                <div class="field">
+                  <label for="np-cat">Kategoriya</label>
+                  <select id="np-cat"></select>
+                </div>
+                <div class="field">
+                  <label for="np-material">Material</label>
+                  <input type="text" id="np-material" placeholder="Baxmal">
+                </div>
+                <div class="field field--full">
+                  <label for="np-desc">Tavsif</label>
+                  <textarea id="np-desc" placeholder="Mahsulot haqida batafsil..."></textarea>
+                </div>
+                <div class="field">
+                  <label for="np-width">Eni (sm)</label>
+                  <input type="number" id="np-width" placeholder="220">
+                </div>
+                <div class="field">
+                  <label for="np-depth">Chuqurligi (sm)</label>
+                  <input type="number" id="np-depth" placeholder="95">
+                </div>
+                <div class="field">
+                  <label for="np-height">Balandligi (sm)</label>
+                  <input type="number" id="np-height" placeholder="82">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:20px;">
+            <div class="a-card">
+              <h2 class="a-card__title" style="margin-bottom:14px;">Narx va ko'rinish</h2>
+              <div class="field" style="margin-bottom:12px;">
+                <label for="np-price">Narx (so'm)</label>
+                <input type="number" id="np-price" value="4800000" min="0" step="50000" required>
+              </div>
+              <div class="field" style="margin-bottom:14px;">
+                <label for="np-old-price">Eski narx (ixtiyoriy)</label>
+                <input type="number" id="np-old-price" placeholder="5500000">
+              </div>
+              <div class="check-list">
+                <label class="check-item" style="justify-content:flex-start;"><input type="checkbox" id="np-is-new" checked> Yangi kolleksiya (is_new)</label>
+                <label class="check-item" style="justify-content:flex-start;"><input type="checkbox" id="np-is-featured"> Tavsiya etilgan (is_featured)</label>
+                <label class="check-item" style="justify-content:flex-start;"><input type="checkbox" id="np-show-app" checked> Ilovada ko'rsatish</label>
+                <label class="check-item" style="justify-content:flex-start;"><input type="checkbox" id="np-installment" checked> Muddatli to'lovga ruxsat</label>
+              </div>
+            </div>
+
+            <div class="a-card a-card--dark">
+              <span class="kicker kicker--gold" style="display:block;margin-bottom:12px;">OLDINDAN KO'RISH</span>
+              <div class="preview-card">
+                <div class="preview-card__body">
+                  <div class="preview-card__name" id="live-prev-name">Avenue kreslo</div>
+                  <div style="font-size:12px;color:var(--text-dark-3);" id="live-prev-meta">Kreslolar · Baxmal</div>
+                  <div class="preview-card__price" id="live-prev-price">4 800 000 so'm</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <!-- ==================== CATEGORIES VIEW ==================== -->
+      <section class="admin-view" id="view-categories">
+        <div class="admin-topbar">
+          <div class="admin-topbar__left">
+            <span class="kicker">KATALOG / KATEGORIYALAR</span>
+            <h1>Kategoriyalar</h1>
+          </div>
+        </div>
+        <div class="orders-split">
+          <div class="a-card">
+            <div class="table-wrap">
+              <table class="a-table">
+                <thead><tr><th>ID</th><th>Nomi (UZ)</th><th>Slug</th><th>Tartib</th><th>Amal</th></tr></thead>
+                <tbody id="admin-cats-body"></tbody>
+              </table>
+            </div>
+          </div>
+          <form class="a-card" id="admin-cat-form">
+            <h2 class="a-card__title" style="margin-bottom:14px;">Kategoriya qo'shish</h2>
+            <div class="field" style="margin-bottom:10px;"><label>Nomi (UZ)</label><input type="text" id="cat-name-uz" required></div>
+            <div class="field" style="margin-bottom:10px;"><label>Nomi (RU)</label><input type="text" id="cat-name-ru"></div>
+            <div class="field" style="margin-bottom:10px;"><label>Slug</label><input type="text" id="cat-slug" required></div>
+            <div class="field" style="margin-bottom:14px;"><label>Tartib</label><input type="number" id="cat-order" value="0"></div>
+            <button type="submit" class="btn btn--dark btn--sm" style="width:100%;height:40px;">Qo'shish</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ==================== INVENTORY VIEW ==================== -->
+      <section class="admin-view" id="view-inventory">
+        <div class="admin-topbar">
+          <div class="admin-topbar__left">
+            <span class="kicker">OMBOR / HARAKATLAR</span>
+            <h1>Ombor harakatlari</h1>
+          </div>
+        </div>
+        <div class="orders-split">
+          <div class="a-card">
+            <div class="table-wrap">
+              <table class="a-table">
+                <thead><tr><th>ID</th><th>Variant ID</th><th>Miqdor</th><th>Sabab</th><th>Sana</th></tr></thead>
+                <tbody id="admin-inv-body"></tbody>
+              </table>
+            </div>
+          </div>
+          <form class="a-card" id="admin-inv-form">
+            <h2 class="a-card__title" style="margin-bottom:14px;">Qoldiqni tuzatish</h2>
+            <div class="field" style="margin-bottom:10px;"><label>Variant ID</label><input type="number" id="inv-variant" required></div>
+            <div class="field" style="margin-bottom:10px;"><label>O'zgarish (+/-)</label><input type="number" id="inv-qty" placeholder="5 yoki -2" required></div>
+            <div class="field" style="margin-bottom:14px;">
+              <label>Sabab</label>
+              <select id="inv-reason">
+                <option value="purchase">Kirim (purchase)</option>
+                <option value="adjust">Tuzatish (adjust)</option>
+                <option value="return">Qaytarish (return)</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--dark btn--sm" style="width:100%;height:40px;">Saqlash</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ==================== PROMOCODES VIEW ==================== -->
+      <section class="admin-view" id="view-promos">
+        <div class="admin-topbar">
+          <div class="admin-topbar__left">
+            <span class="kicker">MARKETING / PROMOKODLAR</span>
+            <h1>Promokodlar</h1>
+          </div>
+        </div>
+        <div class="orders-split">
+          <div class="a-card">
+            <div class="table-wrap">
+              <table class="a-table">
+                <thead><tr><th>Kod</th><th>Turi</th><th>Qiymati</th><th>Ishlatilgan</th><th>Holat</th><th>Amal</th></tr></thead>
+                <tbody id="admin-promos-body"></tbody>
+              </table>
+            </div>
+          </div>
+          <form class="a-card" id="admin-promo-form">
+            <h2 class="a-card__title" style="margin-bottom:14px;">Yangi promokod</h2>
+            <div class="field" style="margin-bottom:10px;"><label>Kod</label><input type="text" id="pr-code" placeholder="QASR15" required></div>
+            <div class="field" style="margin-bottom:10px;">
+              <label>Turi</label>
+              <select id="pr-type">
+                <option value="percent">Foiz (%)</option>
+                <option value="fixed">Summa (so'm)</option>
+              </select>
+            </div>
+            <div class="field" style="margin-bottom:10px;"><label>Qiymati</label><input type="number" id="pr-value" placeholder="10" required></div>
+            <div class="field" style="margin-bottom:14px;"><label>Minimal buyurtma (ixtiyoriy)</label><input type="number" id="pr-min"></div>
+            <button type="submit" class="btn btn--dark btn--sm" style="width:100%;height:40px;">Yaratish</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ==================== BANNERS VIEW ==================== -->
+      <section class="admin-view" id="view-banners">
+        <div class="admin-topbar">
+          <div class="admin-topbar__left">
+            <span class="kicker">KONTENT / BANNERLAR</span>
+            <h1>Bannerlar</h1>
+          </div>
+        </div>
+        <div class="orders-split">
+          <div class="a-card">
+            <div class="table-wrap">
+              <table class="a-table">
+                <thead><tr><th>Sarlavha</th><th>Joy</th><th>Tartib</th><th>Amal</th></tr></thead>
+                <tbody id="admin-banners-body"></tbody>
+              </table>
+            </div>
+          </div>
+          <form class="a-card" id="admin-banner-form">
+            <h2 class="a-card__title" style="margin-bottom:14px;">Yangi banner</h2>
+            <div class="field" style="margin-bottom:10px;"><label>Sarlavha</label><input type="text" id="bn-title" required></div>
+            <div class="field" style="margin-bottom:10px;"><label>Kicker</label><input type="text" id="bn-kicker" placeholder="KUZ — QISH 2026"></div>
+            <div class="field" style="margin-bottom:10px;"><label>Taglavha</label><input type="text" id="bn-subtitle"></div>
+            <div class="field" style="margin-bottom:10px;">
+              <label>Joy</label>
+              <select id="bn-placement">
+                <option value="web_hero">Web Hero</option>
+                <option value="app_hero">App Hero</option>
+                <option value="web_promo">Web Promo</option>
+              </select>
+            </div>
+            <div class="field" style="margin-bottom:14px;"><label>Rasm (fayl)</label><input type="file" id="bn-image" accept="image/*" required></div>
+            <button type="submit" class="btn btn--dark btn--sm" style="width:100%;height:40px;">Yuklash</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- API URL Modal -->
+  <div class="modal-backdrop" id="api-url-modal">
+    <div class="modal">
+      <button class="modal__close" type="button" data-close-modal>&times;</button>
+      <h3 class="font-serif" style="font-size:30px;margin-bottom:12px;">Backend API manzili</h3>
+      <form id="api-url-form" style="display:flex;flex-direction:column;gap:14px;">
+        <div class="field">
+          <label for="api-url-input">API Base URL</label>
+          <input type="url" id="api-url-input" placeholder="http://127.0.0.1:8000/api/" required>
+        </div>
+        <button type="submit" class="btn btn--dark">Saqlash va qayta ulanish</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Mobile Admin Floating Bottom Nav -->
+  <nav class="admin-mobile-nav" aria-label="Mobil admin navigatsiya">
+    <button type="button" class="is-active" data-view="dashboard" aria-label="Bugun">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 17l5-5 4 4 8-9"/><path d="M3 20h18"/></svg>
+    </button>
+    <button type="button" data-view="orders" aria-label="Buyurtmalar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+    </button>
+    <button type="button" data-view="add-product" aria-label="Mahsulot qo'shish">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+    <button type="button" data-view="products" aria-label="Mahsulotlar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+    </button>
+  </nav>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

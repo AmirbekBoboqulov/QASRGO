@@ -15,13 +15,25 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.contrib import admin
+from django.conf import settings
+from django.conf.urls.static import static
 from django.urls import path
 from django.urls import include
+from django.views.generic import TemplateView
+from django.views.static import serve
 from drf_spectacular.views import SpectacularAPIView, SpectacularRedocView, SpectacularSwaggerView
 
 from users.views import RequestOtpView, VerifyOtpView
 
 urlpatterns = [
+    path('', TemplateView.as_view(template_name='index.html'), name='frontend-home'),
+    path('index.html', TemplateView.as_view(template_name='index.html')),
+    path('catalog.html', TemplateView.as_view(template_name='catalog.html')),
+    path('product.html', TemplateView.as_view(template_name='product.html')),
+    path('cart.html', TemplateView.as_view(template_name='cart.html')),
+    path('profile.html', TemplateView.as_view(template_name='profile.html')),
+    path('admin.html', TemplateView.as_view(template_name='admin.html')),
+    path('assets/<path:path>', serve, {'document_root': settings.BASE_DIR / 'assets'}),
     path('admin/', admin.site.urls),
     path('api/schema/', SpectacularAPIView.as_view(), name='schema'),
     path('api/docs/', SpectacularSwaggerView.as_view(url_name='schema'), name='swagger-ui'),

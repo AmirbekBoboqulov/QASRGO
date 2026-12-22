@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verde divan — QASRGO</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="catalog">
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">Q</span>
+        <span class="brand__text">QASRGO</span>
+      </a>
+      <nav class="site-nav">
+        <a href="catalog.html?cat=divanlar" class="is-active">Divanlar</a>
+        <a href="catalog.html?cat=kreslolar">Kreslolar</a>
+        <a href="catalog.html?cat=stollar">Stollar</a>
+        <a href="catalog.html">Yotoqxona</a>
+        <a href="catalog.html">Dekor</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn icon-btn--dark" data-open-search aria-label="Qidirish">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <a href="cart.html" class="cart-pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 12H5L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-pill__text">Savat ·</span>
+          <span data-cart-count>2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="product-detail">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Bosh sahifa</a>
+          <span>/</span>
+          <a href="catalog.html?cat=divanlar" id="p-crumb-cat">Divanlar</a>
+          <span>/</span>
+          <span id="p-crumb-name">Verde divan</span>
+        </div>
+
+        <div class="product-layout">
+          <!-- Gallery -->
+          <div class="gallery">
+            <div class="gallery__thumbs" id="p-thumbs"></div>
+            <div class="gallery__main">
+              <span class="badge badge--new gallery__badge" id="p-gallery-badge">IMZO KOLLEKSIYA</span>
+              <img id="p-main-img" src="assets/images/hero-verde.jpg" alt="Verde divan">
+              <button type="button" class="gallery__zoom" id="p-zoom-btn" aria-label="Kattalashtirish">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Buy Box -->
+          <div class="buy-box">
+            <div>
+              <span class="kicker" id="p-kicker">DIVAN · ART. QG-2041</span>
+              <h1 class="buy-box__title" id="p-title">Verde divan</h1>
+            </div>
+
+            <div class="rating-row">
+              <span class="stars">★★★★★</span>
+              <span id="p-rating">4.9 · 34 ta sharh</span>
+            </div>
+
+            <div class="price-block">
+              <div class="price-block__main">
+                <span class="price-block__current" id="p-price">14 900 000 so'm</span>
+                <span class="price-block__old" id="p-old-price">16 500 000 so'm</span>
+              </div>
+              <div class="price-block__inst" id="p-installment">yoki oyiga 1 241 000 so'mdan · 12 oy bo'lib to'lash</div>
+            </div>
+
+            <div>
+              <div class="option-label">Rang: <span id="p-color-name">Zumrad baxmal</span></div>
+              <div class="swatch-row" id="p-swatches"></div>
+            </div>
+
+            <div>
+              <div class="option-label">O'lcham</div>
+              <div class="size-chips" id="p-sizes"></div>
+            </div>
+
+            <div class="buy-actions">
+              <div class="stepper">
+                <button type="button" id="p-qty-minus" aria-label="Kamaytirish">−</button>
+                <span class="stepper__val" id="p-qty-val">1</span>
+                <button type="button" id="p-qty-plus" aria-label="Ko'paytirish">+</button>
+              </div>
+              <button type="button" class="btn btn--dark btn--cta" id="p-add-cta">Savatga qo'shish</button>
+              <button type="button" class="icon-btn icon-btn--light product-card__wish" style="position:static;width:54px;height:54px;" id="p-wish-btn" aria-label="Saralanganlarga qo'shish">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+              </button>
+            </div>
+
+            <div class="info-tiles">
+              <div class="info-tile">
+                <div class="info-tile__label">Yetkazib berish</div>
+                <div class="info-tile__val">3–5 kun ichida</div>
+              </div>
+              <div class="info-tile">
+                <div class="info-tile__label">Yig'ib berish</div>
+                <div class="info-tile__val">Bepul</div>
+              </div>
+              <div class="info-tile">
+                <div class="info-tile__label">Kafolat</div>
+                <div class="info-tile__val">3 yil rasmiy</div>
+              </div>
+            </div>
+
+            <div class="accordion">
+              <div class="accordion__item is-open">
+                <button type="button" class="accordion__trigger">
+                  <span>Tavsif</span>
+                  <span class="accordion__icon">+</span>
+                </button>
+                <div class="accordion__body" id="p-desc"></div>
+              </div>
+              <div class="accordion__item">
+                <button type="button" class="accordion__trigger">
+                  <span>O'lchamlar va material</span>
+                  <span class="accordion__icon">+</span>
+                </button>
+                <div class="accordion__body">
+                  <p id="p-dims"></p>
+                  <p style="margin-top:8px;">Karkas: quruq eman va qayin fanerasi. Qoplama: dog'ga chidamli yumshoq mato.</p>
+                </div>
+              </div>
+              <div class="accordion__item">
+                <button type="button" class="accordion__trigger">
+                  <span>Yetkazish va qaytarish</span>
+                  <span class="accordion__icon">+</span>
+                </button>
+                <div class="accordion__body">
+                  Toshkent shahri bo'ylab bepul yetkazib berish va xonangizda yig'ib o'rnatish xizmati. 14 kun ichida qaytarish imkoniyati mavjud.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- In Interior Split -->
+    <section class="split-dark">
+      <div class="split-dark__media">
+        <img src="assets/images/hero-living.jpg" alt="Interyerda" loading="lazy">
+      </div>
+      <div class="split-dark__body">
+        <span class="kicker kicker--gold">INTERYERDA</span>
+        <h2 class="split-dark__title">Iliq yog'och va yashil baxmal uyg'unligi</h2>
+        <p class="split-dark__text">
+          Xonangiz o'lchamiga mos rang va matoni tanlashda dizaynerimiz bepul maslahat beradi. Onlayn yoki showroomimizda uchrashish uchun yoziling.
+        </p>
+        <div>
+          <button type="button" class="btn btn--gold btn--lg" id="p-designer-btn" data-open-consultation="designer">Dizaynerga yozish</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section (GET/POST /api/catalog/products/<slug>/reviews/) -->
+    <section class="section" style="padding-bottom:16px;">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__meta">
+            <span class="kicker">XARIDORLAR FIKRI</span>
+            <h2 class="section-title">Sharhlar</h2>
+          </div>
+        </div>
+        <div class="cart-layout" style="padding:0;grid-template-columns:1.2fr 0.8fr;">
+          <div id="reviews-list"></div>
+          <form class="cart-card" id="review-form" style="margin:0;">
+            <h3 class="cart-card__title">Sharh qoldirish</h3>
+            <div class="field" style="margin-bottom:12px;">
+              <label for="rev-rating">Baho</label>
+              <select id="rev-rating">
+                <option value="5">★★★★★ (5)</option>
+                <option value="4">★★★★☆ (4)</option>
+                <option value="3">★★★☆☆ (3)</option>
+                <option value="2">★★☆☆☆ (2)</option>
+                <option value="1">★☆☆☆☆ (1)</option>
+              </select>
+            </div>
+            <div class="field" style="margin-bottom:14px;">
+              <label for="rev-text">Fikringiz</label>
+              <textarea id="rev-text" placeholder="Mahsulot sifati haqida yozing..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--dark" style="width:100%;">Sharh yuborish</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__meta">
+            <span class="kicker">TAVSIYA ETAMIZ</span>
+            <h2 class="section-title">Bu bilan yaxshi mos keladi</h2>
+          </div>
+          <a href="catalog.html" class="link-arrow">Barcha mebellar →</a>
+        </div>
+        <div class="products-grid-4" id="related-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Zoom Lightbox -->
+  <div class="modal-backdrop" id="zoom-modal">
+    <div class="modal modal--img">
+      <button class="modal__close" type="button" data-close-modal aria-label="Yopish">&times;</button>
+      <img id="zoom-modal-img" src="" alt="Kattalashtirilgan rasm">
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;border:none;">
+        <a href="index.html" class="brand"><span class="brand__mark">Q</span><span class="brand__text">QASRGO</span></a>
+        <span>© 2026 QASRGO</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/product.js"></script>
+</body>
+</html>
