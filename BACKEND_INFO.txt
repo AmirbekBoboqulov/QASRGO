@@ -1,0 +1,28 @@
+QASRGO BACKEND MA'LUMOTLARI
+===========================
+
+Loyiha papkasi:
+C:\OSPanel\home\QASRGO
+
+Backendni ishga tushirish:
+1. OSPanel-ni oddiy rejimda oching (Run as administrator emas).
+2. PostgreSQL -> PostgreSQL-16 -> Switch on ni bosing.
+3. Shu papkadagi START_BACKEND.bat faylini ikki marta bosing.
+
+Asosiy manzillar:
+Swagger:
+http://127.0.0.1:8000/api/docs/
+
+API base URL:
+http://127.0.0.1:8000/api/
+
+OpenAPI schema:
+http://127.0.0.1:8000/api/schema/
+
+Schema fayli:
+api-schema.yml
+
+Muhim:
+- PostgreSQL ishlamasa, START_BACKEND.bat xato haqida xabar beradi.
+- Server ishlayotgan terminal oynasini yopmang.
+- Frontendchi API base URL sifatida http://127.0.0.1:8000/api/ dan foydalanadi.
