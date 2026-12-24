@@ -2683,8 +2683,13 @@ ul, ol {
   .product-layout,
   .cart-layout,
   .profile-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 36px;
+  }
+  .product-layout > *,
+  .cart-layout > *,
+  .profile-grid > * {
+    min-width: 0;
   }
   .summary-card {
     position: static;

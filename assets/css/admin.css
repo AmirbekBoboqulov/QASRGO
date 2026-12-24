@@ -247,6 +247,7 @@ body.admin-body {
   border: 1px solid var(--border-subtle);
   border-radius: 16px;
   padding: 20px 22px;
+  min-width: 0;
 }
 
 .a-card--dark {
