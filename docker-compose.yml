@@ -1,0 +1,15 @@
+services:
+  qasrgo:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      SECRET_KEY: "bu-yerga-uzun-tasodifiy-satr-yozing"
+      DEMO_CODE: "12345"
+    volumes:
+      - qasrgo_data:/data
+      - qasrgo_uploads:/app/media/uploads
+volumes:
+  qasrgo_data:
+  qasrgo_uploads:

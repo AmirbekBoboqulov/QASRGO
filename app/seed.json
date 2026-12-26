@@ -1,0 +1,2023 @@
+{
+ "categories": [
+  {
+   "slug": "divanlar",
+   "name": "Divanlar",
+   "image": "/media/kamar.jpg"
+  },
+  {
+   "slug": "kreslolar",
+   "name": "Kreslolar",
+   "image": "/media/sol.jpg"
+  },
+  {
+   "slug": "stullar",
+   "name": "Stullar",
+   "image": "/media/nordik.jpg"
+  },
+  {
+   "slug": "stollar",
+   "name": "Stollar",
+   "image": "/media/lino.jpg"
+  },
+  {
+   "slug": "yotoqxona",
+   "name": "Yotoqxona",
+   "image": "/media/bed_oq.jpg"
+  },
+  {
+   "slug": "saqlash",
+   "name": "Saqlash",
+   "image": "/media/shkaf.jpg"
+  },
+  {
+   "slug": "yoritish",
+   "name": "Yoritish",
+   "image": "/media/latun.jpg"
+  }
+ ],
+ "products": [
+  {
+   "slug": "verde",
+   "name": "Verde divan",
+   "category": "divanlar",
+   "material": "Zumrad baxmal · 3 o'rinli",
+   "price": 14900000,
+   "old_price": 16500000,
+   "tag": "−10%",
+   "image": "/media/verde.jpg",
+   "images": [
+    "/media/hero_verde.jpg"
+   ],
+   "rating": 4.9,
+   "reviews": 36,
+   "stock": 8,
+   "sku": "QG-2041",
+   "description": "Verde divan — mehmonxonaning markaziy buyumi. Zumrad baxmal · 3 o'rinli. Yostiqlar ko'pik va pat aralashmasi bilan to'ldirilgan: shaklini saqlaydi, ammo qattiq emas. Oyoqlar polni tirnamaydigan namat taglik bilan keladi.",
+   "colors": [
+    [
+     "Zumrad",
+     "#1F5A45"
+    ],
+    [
+     "Qum",
+     "#D9C9AE"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "2 o'rinli · 180 sm",
+    "3 o'rinli · 220 sm",
+    "Burchak · 280 sm"
+   ],
+   "specs": [
+    [
+     "O'lchami (E × Ch × B)",
+     "220 × 95 × 82 sm"
+    ],
+    [
+     "O'tirish chuqurligi",
+     "58 sm"
+    ],
+    [
+     "Karkas",
+     "Quritilgan qayin yog'ochi"
+    ],
+    [
+     "To'ldirgich",
+     "Ko'pik va pat aralashmasi"
+    ],
+    [
+     "Oyoqlar",
+     "Eman, 16 sm"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": true,
+   "is_new": false
+  },
+  {
+   "slug": "kamar",
+   "name": "Kamar divan",
+   "category": "divanlar",
+   "material": "Tabiiy teri · 3 o'rinli",
+   "price": 18400000,
+   "old_price": null,
+   "tag": "Xit",
+   "image": "/media/kamar.jpg",
+   "images": [
+    "/media/kamar.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 52,
+   "stock": 5,
+   "sku": "QG-2048",
+   "description": "Kamar divan — mehmonxonaning markaziy buyumi. Tabiiy teri · 3 o'rinli. Yostiqlar ko'pik va pat aralashmasi bilan to'ldirilgan: shaklini saqlaydi, ammo qattiq emas. Oyoqlar polni tirnamaydigan namat taglik bilan keladi.",
+   "colors": [
+    [
+     "Zumrad",
+     "#1F5A45"
+    ],
+    [
+     "Qum",
+     "#D9C9AE"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "2 o'rinli · 180 sm",
+    "3 o'rinli · 220 sm",
+    "Burchak · 280 sm"
+   ],
+   "specs": [
+    [
+     "O'lchami (E × Ch × B)",
+     "220 × 95 × 82 sm"
+    ],
+    [
+     "O'tirish chuqurligi",
+     "58 sm"
+    ],
+    [
+     "Karkas",
+     "Quritilgan qayin yog'ochi"
+    ],
+    [
+     "To'ldirgich",
+     "Ko'pik va pat aralashmasi"
+    ],
+    [
+     "Oyoqlar",
+     "Eman, 16 sm"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": true,
+   "is_new": false
+  },
+  {
+   "slug": "loft",
+   "name": "Loft burchak divan",
+   "category": "divanlar",
+   "material": "Antratsit mato · burchakli",
+   "price": 21500000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/loft.jpg",
+   "images": [
+    "/media/loft.jpg"
+   ],
+   "rating": 4.7,
+   "reviews": 18,
+   "stock": 2,
+   "sku": "QG-2055",
+   "description": "Loft burchak divan — mehmonxonaning markaziy buyumi. Antratsit mato · burchakli. Yostiqlar ko'pik va pat aralashmasi bilan to'ldirilgan: shaklini saqlaydi, ammo qattiq emas. Oyoqlar polni tirnamaydigan namat taglik bilan keladi.",
+   "colors": [
+    [
+     "Zumrad",
+     "#1F5A45"
+    ],
+    [
+     "Qum",
+     "#D9C9AE"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "2 o'rinli · 180 sm",
+    "3 o'rinli · 220 sm",
+    "Burchak · 280 sm"
+   ],
+   "specs": [
+    [
+     "O'lchami (E × Ch × B)",
+     "220 × 95 × 82 sm"
+    ],
+    [
+     "O'tirish chuqurligi",
+     "58 sm"
+    ],
+    [
+     "Karkas",
+     "Quritilgan qayin yog'ochi"
+    ],
+    [
+     "To'ldirgich",
+     "Ko'pik va pat aralashmasi"
+    ],
+    [
+     "Oyoqlar",
+     "Eman, 16 sm"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": true,
+   "is_new": false
+  },
+  {
+   "slug": "nube",
+   "name": "Nube divan",
+   "category": "divanlar",
+   "material": "Rogojka mato · 2 o'rinli",
+   "price": 11700000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/nube.jpg",
+   "images": [
+    "/media/nube.jpg"
+   ],
+   "rating": 4.6,
+   "reviews": 21,
+   "stock": 7,
+   "sku": "QG-2062",
+   "description": "Nube divan — mehmonxonaning markaziy buyumi. Rogojka mato · 2 o'rinli. Yostiqlar ko'pik va pat aralashmasi bilan to'ldirilgan: shaklini saqlaydi, ammo qattiq emas. Oyoqlar polni tirnamaydigan namat taglik bilan keladi.",
+   "colors": [
+    [
+     "Zumrad",
+     "#1F5A45"
+    ],
+    [
+     "Qum",
+     "#D9C9AE"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "2 o'rinli · 180 sm",
+    "3 o'rinli · 220 sm",
+    "Burchak · 280 sm"
+   ],
+   "specs": [
+    [
+     "O'lchami (E × Ch × B)",
+     "220 × 95 × 82 sm"
+    ],
+    [
+     "O'tirish chuqurligi",
+     "58 sm"
+    ],
+    [
+     "Karkas",
+     "Quritilgan qayin yog'ochi"
+    ],
+    [
+     "To'ldirgich",
+     "Ko'pik va pat aralashmasi"
+    ],
+    [
+     "Oyoqlar",
+     "Eman, 16 sm"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "sahro",
+   "name": "Sahro divan",
+   "category": "divanlar",
+   "material": "Konyak teri · 3 o'rinli",
+   "price": 19900000,
+   "old_price": null,
+   "tag": "Yangi",
+   "image": "/media/sahro.jpg",
+   "images": [
+    "/media/sahro.jpg"
+   ],
+   "rating": 5.0,
+   "reviews": 9,
+   "stock": 6,
+   "sku": "QG-2069",
+   "description": "Sahro divan — mehmonxonaning markaziy buyumi. Konyak teri · 3 o'rinli. Yostiqlar ko'pik va pat aralashmasi bilan to'ldirilgan: shaklini saqlaydi, ammo qattiq emas. Oyoqlar polni tirnamaydigan namat taglik bilan keladi.",
+   "colors": [
+    [
+     "Zumrad",
+     "#1F5A45"
+    ],
+    [
+     "Qum",
+     "#D9C9AE"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "2 o'rinli · 180 sm",
+    "3 o'rinli · 220 sm",
+    "Burchak · 280 sm"
+   ],
+   "specs": [
+    [
+     "O'lchami (E × Ch × B)",
+     "220 × 95 × 82 sm"
+    ],
+    [
+     "O'tirish chuqurligi",
+     "58 sm"
+    ],
+    [
+     "Karkas",
+     "Quritilgan qayin yog'ochi"
+    ],
+    [
+     "To'ldirgich",
+     "Ko'pik va pat aralashmasi"
+    ],
+    [
+     "Oyoqlar",
+     "Eman, 16 sm"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": true
+  },
+  {
+   "slug": "oltin",
+   "name": "Oltin divan",
+   "category": "divanlar",
+   "material": "Xantal teri · 3 o'rinli",
+   "price": 22600000,
+   "old_price": null,
+   "tag": "Yangi",
+   "image": "/media/oltin.jpg",
+   "images": [
+    "/media/oltin.jpg"
+   ],
+   "rating": 4.9,
+   "reviews": 7,
+   "stock": 4,
+   "sku": "QG-2076",
+   "description": "Oltin divan — mehmonxonaning markaziy buyumi. Xantal teri · 3 o'rinli. Yostiqlar ko'pik va pat aralashmasi bilan to'ldirilgan: shaklini saqlaydi, ammo qattiq emas. Oyoqlar polni tirnamaydigan namat taglik bilan keladi.",
+   "colors": [
+    [
+     "Zumrad",
+     "#1F5A45"
+    ],
+    [
+     "Qum",
+     "#D9C9AE"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "2 o'rinli · 180 sm",
+    "3 o'rinli · 220 sm",
+    "Burchak · 280 sm"
+   ],
+   "specs": [
+    [
+     "O'lchami (E × Ch × B)",
+     "220 × 95 × 82 sm"
+    ],
+    [
+     "O'tirish chuqurligi",
+     "58 sm"
+    ],
+    [
+     "Karkas",
+     "Quritilgan qayin yog'ochi"
+    ],
+    [
+     "To'ldirgich",
+     "Ko'pik va pat aralashmasi"
+    ],
+    [
+     "Oyoqlar",
+     "Eman, 16 sm"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": true
+  },
+  {
+   "slug": "bulut",
+   "name": "Bulut divan",
+   "category": "divanlar",
+   "material": "Sutrang teri · 2 o'rinli",
+   "price": 12800000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/bulut.jpg",
+   "images": [
+    "/media/bulut.jpg"
+   ],
+   "rating": 4.7,
+   "reviews": 15,
+   "stock": 9,
+   "sku": "QG-2083",
+   "description": "Bulut divan — mehmonxonaning markaziy buyumi. Sutrang teri · 2 o'rinli. Yostiqlar ko'pik va pat aralashmasi bilan to'ldirilgan: shaklini saqlaydi, ammo qattiq emas. Oyoqlar polni tirnamaydigan namat taglik bilan keladi.",
+   "colors": [
+    [
+     "Zumrad",
+     "#1F5A45"
+    ],
+    [
+     "Qum",
+     "#D9C9AE"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "2 o'rinli · 180 sm",
+    "3 o'rinli · 220 sm",
+    "Burchak · 280 sm"
+   ],
+   "specs": [
+    [
+     "O'lchami (E × Ch × B)",
+     "220 × 95 × 82 sm"
+    ],
+    [
+     "O'tirish chuqurligi",
+     "58 sm"
+    ],
+    [
+     "Karkas",
+     "Quritilgan qayin yog'ochi"
+    ],
+    [
+     "To'ldirgich",
+     "Ko'pik va pat aralashmasi"
+    ],
+    [
+     "Oyoqlar",
+     "Eman, 16 sm"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "limon",
+   "name": "Limon divan",
+   "category": "divanlar",
+   "material": "Sariq mato · 2 o'rinli",
+   "price": 9600000,
+   "old_price": 11200000,
+   "tag": "−14%",
+   "image": "/media/limon.jpg",
+   "images": [
+    "/media/limon.jpg"
+   ],
+   "rating": 4.5,
+   "reviews": 28,
+   "stock": 11,
+   "sku": "QG-2090",
+   "description": "Limon divan — mehmonxonaning markaziy buyumi. Sariq mato · 2 o'rinli. Yostiqlar ko'pik va pat aralashmasi bilan to'ldirilgan: shaklini saqlaydi, ammo qattiq emas. Oyoqlar polni tirnamaydigan namat taglik bilan keladi.",
+   "colors": [
+    [
+     "Zumrad",
+     "#1F5A45"
+    ],
+    [
+     "Qum",
+     "#D9C9AE"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "2 o'rinli · 180 sm",
+    "3 o'rinli · 220 sm",
+    "Burchak · 280 sm"
+   ],
+   "specs": [
+    [
+     "O'lchami (E × Ch × B)",
+     "220 × 95 × 82 sm"
+    ],
+    [
+     "O'tirish chuqurligi",
+     "58 sm"
+    ],
+    [
+     "Karkas",
+     "Quritilgan qayin yog'ochi"
+    ],
+    [
+     "To'ldirgich",
+     "Ko'pik va pat aralashmasi"
+    ],
+    [
+     "Oyoqlar",
+     "Eman, 16 sm"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "qum",
+   "name": "Qum burchak divan",
+   "category": "divanlar",
+   "material": "Zig'ir mato · burchakli",
+   "price": 24300000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/room_beige.jpg",
+   "images": [
+    "/media/room_beige.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 11,
+   "stock": 3,
+   "sku": "QG-2097",
+   "description": "Qum burchak divan — mehmonxonaning markaziy buyumi. Zig'ir mato · burchakli. Yostiqlar ko'pik va pat aralashmasi bilan to'ldirilgan: shaklini saqlaydi, ammo qattiq emas. Oyoqlar polni tirnamaydigan namat taglik bilan keladi.",
+   "colors": [
+    [
+     "Zumrad",
+     "#1F5A45"
+    ],
+    [
+     "Qum",
+     "#D9C9AE"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "2 o'rinli · 180 sm",
+    "3 o'rinli · 220 sm",
+    "Burchak · 280 sm"
+   ],
+   "specs": [
+    [
+     "O'lchami (E × Ch × B)",
+     "220 × 95 × 82 sm"
+    ],
+    [
+     "O'tirish chuqurligi",
+     "58 sm"
+    ],
+    [
+     "Karkas",
+     "Quritilgan qayin yog'ochi"
+    ],
+    [
+     "To'ldirgich",
+     "Ko'pik va pat aralashmasi"
+    ],
+    [
+     "Oyoqlar",
+     "Eman, 16 sm"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "sol",
+   "name": "Sol kreslo",
+   "category": "kreslolar",
+   "material": "Xantal mato · eman oyoq",
+   "price": 4200000,
+   "old_price": null,
+   "tag": "Xit",
+   "image": "/media/sol.jpg",
+   "images": [
+    "/media/sol.jpg"
+   ],
+   "rating": 4.9,
+   "reviews": 64,
+   "stock": 14,
+   "sku": "QG-2104",
+   "description": "Sol kreslo — kitob o'qish va dam olish uchun qulay kreslo. Xantal mato · eman oyoq. Suyanchiq belni to'g'ri ushlaydi, o'rindiq esa uzoq o'tirganda ham charchatmaydi.",
+   "colors": [
+    [
+     "Xantal",
+     "#D2A21F"
+    ],
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Xantal mato · eman oyoq"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": true,
+   "is_new": false
+  },
+  {
+   "slug": "marvarid",
+   "name": "Marvarid kreslo",
+   "category": "kreslolar",
+   "material": "Sutrang baxmal · kapitone",
+   "price": 3900000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/marvarid.jpg",
+   "images": [
+    "/media/marvarid.jpg"
+   ],
+   "rating": 4.7,
+   "reviews": 19,
+   "stock": 6,
+   "sku": "QG-2111",
+   "description": "Marvarid kreslo — kitob o'qish va dam olish uchun qulay kreslo. Sutrang baxmal · kapitone. Suyanchiq belni to'g'ri ushlaydi, o'rindiq esa uzoq o'tirganda ham charchatmaydi.",
+   "colors": [
+    [
+     "Xantal",
+     "#D2A21F"
+    ],
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Sutrang baxmal · kapitone"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "atlas",
+   "name": "Atlas kreslo",
+   "category": "kreslolar",
+   "material": "Kulrang-ko'k mato",
+   "price": 3600000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/atlas.jpg",
+   "images": [
+    "/media/atlas.jpg"
+   ],
+   "rating": 4.6,
+   "reviews": 13,
+   "stock": 5,
+   "sku": "QG-2118",
+   "description": "Atlas kreslo — kitob o'qish va dam olish uchun qulay kreslo. Kulrang-ko'k mato. Suyanchiq belni to'g'ri ushlaydi, o'rindiq esa uzoq o'tirganda ham charchatmaydi.",
+   "colors": [
+    [
+     "Xantal",
+     "#D2A21F"
+    ],
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Kulrang-ko'k mato"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "gul",
+   "name": "Gul kreslo",
+   "category": "kreslolar",
+   "material": "Pushti baxmal",
+   "price": 3400000,
+   "old_price": 3900000,
+   "tag": "−13%",
+   "image": "/media/gul.jpg",
+   "images": [
+    "/media/gul.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 22,
+   "stock": 7,
+   "sku": "QG-2125",
+   "description": "Gul kreslo — kitob o'qish va dam olish uchun qulay kreslo. Pushti baxmal. Suyanchiq belni to'g'ri ushlaydi, o'rindiq esa uzoq o'tirganda ham charchatmaydi.",
+   "colors": [
+    [
+     "Xantal",
+     "#D2A21F"
+    ],
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Pushti baxmal"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "qanot",
+   "name": "Qanot kreslo",
+   "category": "kreslolar",
+   "material": "Oq teri · egma yog'och",
+   "price": 4700000,
+   "old_price": null,
+   "tag": "Yangi",
+   "image": "/media/qanot.jpg",
+   "images": [
+    "/media/qanot.jpg"
+   ],
+   "rating": 4.9,
+   "reviews": 6,
+   "stock": 4,
+   "sku": "QG-2132",
+   "description": "Qanot kreslo — kitob o'qish va dam olish uchun qulay kreslo. Oq teri · egma yog'och. Suyanchiq belni to'g'ri ushlaydi, o'rindiq esa uzoq o'tirganda ham charchatmaydi.",
+   "colors": [
+    [
+     "Xantal",
+     "#D2A21F"
+    ],
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Oq teri · egma yog'och"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": true
+  },
+  {
+   "slug": "nordik",
+   "name": "Nordik stul",
+   "category": "stullar",
+   "material": "Qora · buk oyoq",
+   "price": 890000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/nordik.jpg",
+   "images": [
+    "/media/nordik.jpg"
+   ],
+   "rating": 4.7,
+   "reviews": 88,
+   "stock": 46,
+   "sku": "QG-2139",
+   "description": "Nordik stul — oshxona va ish xonasi uchun mustahkam stul. Qora · buk oyoq. Yengil, tozalash oson, 120 kg gacha yukka chidaydi.",
+   "colors": [
+    [
+     "Qora",
+     "#2A2C2E"
+    ],
+    [
+     "Kulrang",
+     "#9A9C9E"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Qora · buk oyoq"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": true,
+   "is_new": false
+  },
+  {
+   "slug": "tosh",
+   "name": "Tosh stul",
+   "category": "stullar",
+   "material": "Kulrang mato · aylanuvchi",
+   "price": 1650000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/tosh.jpg",
+   "images": [
+    "/media/tosh.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 31,
+   "stock": 12,
+   "sku": "QG-2146",
+   "description": "Tosh stul — oshxona va ish xonasi uchun mustahkam stul. Kulrang mato · aylanuvchi. Yengil, tozalash oson, 120 kg gacha yukka chidaydi.",
+   "colors": [
+    [
+     "Qora",
+     "#2A2C2E"
+    ],
+    [
+     "Kulrang",
+     "#9A9C9E"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Kulrang mato · aylanuvchi"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "bar",
+   "name": "Nero bar stuli",
+   "category": "stullar",
+   "material": "Qora · buk oyoq",
+   "price": 1150000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/bar.jpg",
+   "images": [
+    "/media/bar.jpg"
+   ],
+   "rating": 4.6,
+   "reviews": 17,
+   "stock": 9,
+   "sku": "QG-2153",
+   "description": "Nero bar stuli — oshxona va ish xonasi uchun mustahkam stul. Qora · buk oyoq. Yengil, tozalash oson, 120 kg gacha yukka chidaydi.",
+   "colors": [
+    [
+     "Qora",
+     "#2A2C2E"
+    ],
+    [
+     "Kulrang",
+     "#9A9C9E"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Qora · buk oyoq"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "kashtan",
+   "name": "Kashtan stul",
+   "category": "stullar",
+   "material": "Jigarrang baxmal",
+   "price": 1450000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/kashtan.jpg",
+   "images": [
+    "/media/kashtan.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 25,
+   "stock": 15,
+   "sku": "QG-2160",
+   "description": "Kashtan stul — oshxona va ish xonasi uchun mustahkam stul. Jigarrang baxmal. Yengil, tozalash oson, 120 kg gacha yukka chidaydi.",
+   "colors": [
+    [
+     "Qora",
+     "#2A2C2E"
+    ],
+    [
+     "Kulrang",
+     "#9A9C9E"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Jigarrang baxmal"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "kumush",
+   "name": "Kumush stul",
+   "category": "stullar",
+   "material": "Kulrang mato · eman oyoq",
+   "price": 1350000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/kumush.jpg",
+   "images": [
+    "/media/kumush.jpg"
+   ],
+   "rating": 4.7,
+   "reviews": 14,
+   "stock": 10,
+   "sku": "QG-2167",
+   "description": "Kumush stul — oshxona va ish xonasi uchun mustahkam stul. Kulrang mato · eman oyoq. Yengil, tozalash oson, 120 kg gacha yukka chidaydi.",
+   "colors": [
+    [
+     "Qora",
+     "#2A2C2E"
+    ],
+    [
+     "Kulrang",
+     "#9A9C9E"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Kulrang mato · eman oyoq"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "lino",
+   "name": "Lino yozuv stoli",
+   "category": "stollar",
+   "material": "Eman · 120 sm",
+   "price": 3800000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/lino.jpg",
+   "images": [
+    "/media/lino.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 12,
+   "stock": 6,
+   "sku": "QG-2174",
+   "description": "Lino yozuv stoli — tabiiy yog'och teksturali stol. Eman · 120 sm. Yuzasi namlik va tirnalishga chidamli lak bilan qoplangan.",
+   "colors": [
+    [
+     "Eman",
+     "#C9A77C"
+    ],
+    [
+     "Yong'oq",
+     "#7A5236"
+    ]
+   ],
+   "sizes": [
+    "120 sm",
+    "140 sm"
+   ],
+   "specs": [
+    [
+     "Material",
+     "Eman · 120 sm"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "studio",
+   "name": "Studio ish stoli",
+   "category": "stollar",
+   "material": "Yong'oq · 140 sm",
+   "price": 4300000,
+   "old_price": null,
+   "tag": "Yangi",
+   "image": "/media/studio.jpg",
+   "images": [
+    "/media/studio.jpg"
+   ],
+   "rating": 4.9,
+   "reviews": 8,
+   "stock": 4,
+   "sku": "QG-2181",
+   "description": "Studio ish stoli — tabiiy yog'och teksturali stol. Yong'oq · 140 sm. Yuzasi namlik va tirnalishga chidamli lak bilan qoplangan.",
+   "colors": [
+    [
+     "Eman",
+     "#C9A77C"
+    ],
+    [
+     "Yong'oq",
+     "#7A5236"
+    ]
+   ],
+   "sizes": [
+    "120 sm",
+    "140 sm"
+   ],
+   "specs": [
+    [
+     "Material",
+     "Yong'oq · 140 sm"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": true
+  },
+  {
+   "slug": "oy",
+   "name": "Oy dumaloq stol",
+   "category": "stollar",
+   "material": "Oq · Ø 90 sm",
+   "price": 2900000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/oy.jpg",
+   "images": [
+    "/media/oy.jpg"
+   ],
+   "rating": 4.6,
+   "reviews": 20,
+   "stock": 8,
+   "sku": "QG-2188",
+   "description": "Oy dumaloq stol — tabiiy yog'och teksturali stol. Oq · Ø 90 sm. Yuzasi namlik va tirnalishga chidamli lak bilan qoplangan.",
+   "colors": [
+    [
+     "Eman",
+     "#C9A77C"
+    ],
+    [
+     "Yong'oq",
+     "#7A5236"
+    ]
+   ],
+   "sizes": [
+    "120 sm",
+    "140 sm"
+   ],
+   "specs": [
+    [
+     "Material",
+     "Oq · Ø 90 sm"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "eman",
+   "name": "Eman oshxona to'plami",
+   "category": "stollar",
+   "material": "Stol va 4 ta stul",
+   "price": 9800000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/eman.jpg",
+   "images": [
+    "/media/eman.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 16,
+   "stock": 5,
+   "sku": "QG-2195",
+   "description": "Eman oshxona to'plami — tabiiy yog'och teksturali stol. Stol va 4 ta stul. Yuzasi namlik va tirnalishga chidamli lak bilan qoplangan.",
+   "colors": [
+    [
+     "Eman",
+     "#C9A77C"
+    ],
+    [
+     "Yong'oq",
+     "#7A5236"
+    ]
+   ],
+   "sizes": [
+    "120 sm",
+    "140 sm"
+   ],
+   "specs": [
+    [
+     "Material",
+     "Stol va 4 ta stul"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": true,
+   "is_new": false
+  },
+  {
+   "slug": "sulton",
+   "name": "Sulton karavot",
+   "category": "yotoqxona",
+   "material": "Kapitone · 180×200",
+   "price": 13500000,
+   "old_price": null,
+   "tag": "Xit",
+   "image": "/media/sulton.jpg",
+   "images": [
+    "/media/sulton.jpg"
+   ],
+   "rating": 4.9,
+   "reviews": 41,
+   "stock": 3,
+   "sku": "QG-2202",
+   "description": "Sulton karavot — sokin uyqu uchun. Kapitone · 180×200. Mustahkam karkas va ortopedik asos, matras alohida tanlanadi.",
+   "colors": [
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "160 × 200",
+    "180 × 200"
+   ],
+   "specs": [
+    [
+     "Material",
+     "Kapitone · 180×200"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": true,
+   "is_new": false
+  },
+  {
+   "slug": "oqtun",
+   "name": "Oq tun karavot",
+   "category": "yotoqxona",
+   "material": "Oq mato · 160×200",
+   "price": 11900000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/bed_oq.jpg",
+   "images": [
+    "/media/bed_oq.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 23,
+   "stock": 6,
+   "sku": "QG-2209",
+   "description": "Oq tun karavot — sokin uyqu uchun. Oq mato · 160×200. Mustahkam karkas va ortopedik asos, matras alohida tanlanadi.",
+   "colors": [
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "160 × 200",
+    "180 × 200"
+   ],
+   "specs": [
+    [
+     "Material",
+     "Oq mato · 160×200"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "terra",
+   "name": "Terra karavot",
+   "category": "yotoqxona",
+   "material": "Eman · 160×200",
+   "price": 10400000,
+   "old_price": null,
+   "tag": "Yangi",
+   "image": "/media/bed_terra.jpg",
+   "images": [
+    "/media/bed_terra.jpg"
+   ],
+   "rating": 4.9,
+   "reviews": 5,
+   "stock": 4,
+   "sku": "QG-2216",
+   "description": "Terra karavot — sokin uyqu uchun. Eman · 160×200. Mustahkam karkas va ortopedik asos, matras alohida tanlanadi.",
+   "colors": [
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "160 × 200",
+    "180 × 200"
+   ],
+   "specs": [
+    [
+     "Material",
+     "Eman · 160×200"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": true
+  },
+  {
+   "slug": "tun",
+   "name": "Tun karavot",
+   "category": "yotoqxona",
+   "material": "Qora eko-teri · 180×200",
+   "price": 12700000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/bed_tun.jpg",
+   "images": [
+    "/media/bed_tun.jpg"
+   ],
+   "rating": 4.7,
+   "reviews": 12,
+   "stock": 7,
+   "sku": "QG-2223",
+   "description": "Tun karavot — sokin uyqu uchun. Qora eko-teri · 180×200. Mustahkam karkas va ortopedik asos, matras alohida tanlanadi.",
+   "colors": [
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "160 × 200",
+    "180 × 200"
+   ],
+   "specs": [
+    [
+     "Material",
+     "Qora eko-teri · 180×200"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "tumba",
+   "name": "Yog'och tumba",
+   "category": "yotoqxona",
+   "material": "Mango yog'ochi",
+   "price": 1900000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/tumba.jpg",
+   "images": [
+    "/media/tumba.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 33,
+   "stock": 13,
+   "sku": "QG-2230",
+   "description": "Yog'och tumba — sokin uyqu uchun. Mango yog'ochi. Mustahkam karkas va ortopedik asos, matras alohida tanlanadi.",
+   "colors": [
+    [
+     "Sutrang",
+     "#EFE8DA"
+    ],
+    [
+     "Grafit",
+     "#3B3F42"
+    ]
+   ],
+   "sizes": [
+    "160 × 200",
+    "180 × 200"
+   ],
+   "specs": [
+    [
+     "Material",
+     "Mango yog'ochi"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "shkaf",
+   "name": "Yong'oq shkaf",
+   "category": "saqlash",
+   "material": "Yong'oq shpon · 2 eshikli",
+   "price": 8700000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/shkaf.jpg",
+   "images": [
+    "/media/shkaf.jpg"
+   ],
+   "rating": 4.7,
+   "reviews": 10,
+   "stock": 5,
+   "sku": "QG-2237",
+   "description": "Yong'oq shkaf — kiyim va buyumlar uchun sig'imli yechim. Yong'oq shpon · 2 eshikli. Eshiklar sekin yopiladigan ilgaklar bilan jihozlangan.",
+   "colors": [
+    [
+     "Yong'oq",
+     "#7A5236"
+    ],
+    [
+     "Eman",
+     "#C9A77C"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Yong'oq shpon · 2 eshikli"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "modul",
+   "name": "Modul javon",
+   "category": "saqlash",
+   "material": "Eman · osma",
+   "price": 3200000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/modul.jpg",
+   "images": [
+    "/media/modul.jpg"
+   ],
+   "rating": 4.6,
+   "reviews": 9,
+   "stock": 6,
+   "sku": "QG-2244",
+   "description": "Modul javon — kiyim va buyumlar uchun sig'imli yechim. Eman · osma. Eshiklar sekin yopiladigan ilgaklar bilan jihozlangan.",
+   "colors": [
+    [
+     "Yong'oq",
+     "#7A5236"
+    ],
+    [
+     "Eman",
+     "#C9A77C"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Eman · osma"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "kub",
+   "name": "Kub devor javoni",
+   "category": "saqlash",
+   "material": "Eman va oq MDF",
+   "price": 5400000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/kub.jpg",
+   "images": [
+    "/media/kub.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 14,
+   "stock": 8,
+   "sku": "QG-2251",
+   "description": "Kub devor javoni — kiyim va buyumlar uchun sig'imli yechim. Eman va oq MDF. Eshiklar sekin yopiladigan ilgaklar bilan jihozlangan.",
+   "colors": [
+    [
+     "Yong'oq",
+     "#7A5236"
+    ],
+    [
+     "Eman",
+     "#C9A77C"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Eman va oq MDF"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "torsher",
+   "name": "Grafit torsher",
+   "category": "yoritish",
+   "material": "Metall · 165 sm",
+   "price": 1280000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/torsher.jpg",
+   "images": [
+    "/media/torsher.jpg"
+   ],
+   "rating": 4.8,
+   "reviews": 47,
+   "stock": 21,
+   "sku": "QG-2258",
+   "description": "Grafit torsher — xonaga iliq va yumshoq yorug'lik beradi. Metall · 165 sm. E27 lampa uchun, lampa to'plamga kiradi.",
+   "colors": [
+    [
+     "Grafit",
+     "#3B3F42"
+    ],
+    [
+     "Latun",
+     "#C9A24B"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Metall · 165 sm"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": true,
+   "is_new": false
+  },
+  {
+   "slug": "osma",
+   "name": "Oq osma chiroq",
+   "category": "yoritish",
+   "material": "Metall · Ø 35 sm",
+   "price": 760000,
+   "old_price": null,
+   "tag": null,
+   "image": "/media/lamp_oq.jpg",
+   "images": [
+    "/media/lamp_oq.jpg"
+   ],
+   "rating": 4.7,
+   "reviews": 29,
+   "stock": 17,
+   "sku": "QG-2265",
+   "description": "Oq osma chiroq — xonaga iliq va yumshoq yorug'lik beradi. Metall · Ø 35 sm. E27 lampa uchun, lampa to'plamga kiradi.",
+   "colors": [
+    [
+     "Grafit",
+     "#3B3F42"
+    ],
+    [
+     "Latun",
+     "#C9A24B"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Metall · Ø 35 sm"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": false
+  },
+  {
+   "slug": "latun",
+   "name": "Latun osma chiroqlar",
+   "category": "yoritish",
+   "material": "Latun · 5 ta plafon",
+   "price": 2450000,
+   "old_price": null,
+   "tag": "Yangi",
+   "image": "/media/latun.jpg",
+   "images": [
+    "/media/latun.jpg"
+   ],
+   "rating": 4.9,
+   "reviews": 11,
+   "stock": 9,
+   "sku": "QG-2272",
+   "description": "Latun osma chiroqlar — xonaga iliq va yumshoq yorug'lik beradi. Latun · 5 ta plafon. E27 lampa uchun, lampa to'plamga kiradi.",
+   "colors": [
+    [
+     "Grafit",
+     "#3B3F42"
+    ],
+    [
+     "Latun",
+     "#C9A24B"
+    ]
+   ],
+   "sizes": [],
+   "specs": [
+    [
+     "Material",
+     "Latun · 5 ta plafon"
+    ],
+    [
+     "Kafolat",
+     "[MUDDAT]"
+    ],
+    [
+     "Yig'ish",
+     "Bepul, usta olib keladi"
+    ],
+    [
+     "Ishlab chiqarilgan",
+     "O'zbekiston"
+    ]
+   ],
+   "is_hit": false,
+   "is_new": true
+  }
+ ],
+ "slides": [
+  {
+   "kicker": "YANGI KOLLEKSIYA · 2026",
+   "title": "Verde —\nzumrad baxmal",
+   "text": "Chuqur o'tirish joyi, qo'lda tikilgan baxmal va eman oyoqlar. Mehmonxonangizning markaziy buyumi.",
+   "image": "/media/hero_verde.jpg",
+   "link": "/product/verde"
+  },
+  {
+   "kicker": "YOTOQXONA",
+   "title": "Sokin tunlar\nuchun",
+   "text": "Karavotlar, tumbalar va yumshoq yorug'lik — bitta uslubda, bitta buyurtmada.",
+   "image": "/media/room_bed.jpg",
+   "link": "/catalog/yotoqxona"
+  },
+  {
+   "kicker": "INTERYER G'OYALARI",
+   "title": "Tayyor xona\nyechimlari",
+   "text": "Dizaynerlarimiz tanlagan to'plamlar: divan, stol va yoritish bir-biriga mos.",
+   "image": "/media/room_orange.jpg",
+   "link": "/catalog/divanlar"
+  }
+ ],
+ "rooms": [
+  {
+   "name": "Mehmonxona",
+   "count": "12 ta buyum",
+   "image": "/media/room_leather.jpg",
+   "link": "/catalog/divanlar"
+  },
+  {
+   "name": "Yotoqxona",
+   "count": "9 ta buyum",
+   "image": "/media/room_darkbed.jpg",
+   "link": "/catalog/yotoqxona"
+  },
+  {
+   "name": "Ovqatlanish xonasi",
+   "count": "8 ta buyum",
+   "image": "/media/room_dining.jpg",
+   "link": "/catalog/stollar"
+  }
+ ],
+ "reviews": [
+  {
+   "name": "Dilnoza R.",
+   "rating": 5,
+   "title": "Rangi rasmdagidan ham chiroyli",
+   "text": "Ikki hafta ishlatdik — sifati juda yaxshi, bolalar sakrasa ham shaklini yo'qotmadi. Ustalar 20 daqiqada yig'ib berishdi."
+  },
+  {
+   "name": "Jasur T.",
+   "rating": 5,
+   "title": "Juda qulay",
+   "text": "Biz izlaganidek chiqdi. Yetkazish va'da qilingan kuni keldi, liftga sig'di."
+  },
+  {
+   "name": "Madina K.",
+   "rating": 5,
+   "title": "Muddatli to'lovga oldik",
+   "text": "Rasmiylashtirish 10 daqiqa vaqt oldi. Uyga juda yarashdi."
+  }
+ ],
+ "customers": [
+  [
+   "Dilnoza",
+   "Rahimova",
+   "Toshkent"
+  ],
+  [
+   "Kamola",
+   "Yusupova",
+   "Samarqand"
+  ],
+  [
+   "Sardor",
+   "Aliyev",
+   "Toshkent"
+  ],
+  [
+   "Nigora",
+   "Karimova",
+   "Buxoro"
+  ],
+  [
+   "Jasur",
+   "Toshmatov",
+   "Toshkent"
+  ],
+  [
+   "Madina",
+   "Qodirova",
+   "Andijon"
+  ],
+  [
+   "Aziz",
+   "Normatov",
+   "Toshkent"
+  ],
+  [
+   "Otabek",
+   "Fayzullayev",
+   "Toshkent"
+  ],
+  [
+   "Zarina",
+   "Ismoilova",
+   "Namangan"
+  ],
+  [
+   "Sherzod",
+   "Ergashev",
+   "Farg'ona"
+  ],
+  [
+   "Malika",
+   "Tursunova",
+   "Toshkent"
+  ],
+  [
+   "Bekzod",
+   "Xolmatov",
+   "Samarqand"
+  ]
+ ]
+}

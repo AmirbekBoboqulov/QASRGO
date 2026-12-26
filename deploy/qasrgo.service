@@ -1,0 +1,13 @@
+# Docker'siz variant: /etc/systemd/system/qasrgo.service
+[Unit]
+Description=QASRGO (API + sayt)
+After=network.target
+
+[Service]
+WorkingDirectory=/opt/qasrgo
+EnvironmentFile=/opt/qasrgo/.env
+ExecStart=/opt/qasrgo/venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

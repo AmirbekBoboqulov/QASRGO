@@ -1,10 +1,6 @@
-Django==6.1.4
-djangorestframework==3.18.3
-django-filter==26.2
-djangorestframework-simplejwt==5.5.1
-psycopg[binary]==3.3.10
-Pillow==13.0.0
-python-dotenv==1.2.4
-requests==2.34.2
-drf-spectacular==0.30.0
-gunicorn==23.0.0
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+pyjwt>=2.8
+python-multipart>=0.0.9
+psycopg[binary]>=3.2

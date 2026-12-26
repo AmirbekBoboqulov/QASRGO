@@ -1,10 +1,8 @@
 .venv/
 __pycache__/
 *.py[cod]
-db.sqlite3
 .env
-media/
-staticfiles/
+data/
+media/uploads/
 .pytest_cache/
-runtime/*.log
-runtime/*.err.log
+*.log
